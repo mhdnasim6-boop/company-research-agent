@@ -1,0 +1,377 @@
+{
+  "date": "2026-12-27",
+  "model": "ollama:qwen3:4b-instruct",
+  "results": [
+    {
+      "company": "Infosys",
+      "listed": true,
+      "tools": [
+        "get_company_profile",
+        "search_news",
+        "search",
+        "search",
+        "get_stock_price",
+        "get_financials"
+      ],
+      "stock_choice": true,
+      "research_done": true,
+      "topics": [
+        "products",
+        "competitors"
+      ],
+      "correct": true
+    },
+    {
+      "company": "Tata Consultancy Services",
+      "listed": true,
+      "tools": [
+        "get_company_profile",
+        "search_news",
+        "search",
+        "search",
+        "get_stock_price",
+        "get_financials",
+        "search"
+      ],
+      "stock_choice": true,
+      "research_done": true,
+      "topics": [
+        "products",
+        "competitors"
+      ],
+      "correct": true
+    },
+    {
+      "company": "Reliance Industries",
+      "listed": true,
+      "tools": [
+        "get_company_profile",
+        "search_news",
+        "search",
+        "search",
+        "get_company_profile",
+        "get_stock_price",
+        "get_financials",
+        "search",
+        "get_stock_price",
+        "get_financials"
+      ],
+      "stock_choice": true,
+      "research_done": true,
+      "topics": [
+        "products",
+        "competitors"
+      ],
+      "correct": true
+    },
+    {
+      "company": "HDFC Bank",
+      "listed": true,
+      "tools": [
+        "get_company_profile",
+        "search_news",
+        "search",
+        "search",
+        "get_stock_price",
+        "get_financials"
+      ],
+      "stock_choice": true,
+      "research_done": true,
+      "topics": [
+        "products",
+        "competitors"
+      ],
+      "correct": true
+    },
+    {
+      "company": "Apple",
+      "listed": true,
+      "tools": [
+        "get_company_profile",
+        "search_news",
+        "search",
+        "search",
+        "get_stock_price",
+        "get_financials"
+      ],
+      "stock_choice": true,
+      "research_done": true,
+      "topics": [
+        "products",
+        "competitors"
+      ],
+      "correct": true
+    },
+    {
+      "company": "Microsoft",
+      "listed": true,
+      "tools": [
+        "get_company_profile",
+        "search_news",
+        "search",
+        "search",
+        "get_stock_price",
+        "get_financials"
+      ],
+      "stock_choice": true,
+      "research_done": true,
+      "topics": [
+        "products",
+        "competitors"
+      ],
+      "correct": true
+    },
+    {
+      "company": "Toyota",
+      "listed": true,
+      "tools": [
+        "get_company_profile",
+        "search_news",
+        "search",
+        "search",
+        "get_stock_price",
+        "get_financials"
+      ],
+      "stock_choice": true,
+      "research_done": true,
+      "topics": [
+        "products",
+        "competitors"
+      ],
+      "correct": true
+    },
+    {
+      "company": "Nestle",
+      "listed": true,
+      "tools": [
+        "get_company_profile",
+        "search_news",
+        "search",
+        "search",
+        "get_stock_price",
+        "get_financials",
+        "search",
+        "get_stock_price",
+        "get_financials"
+      ],
+      "stock_choice": true,
+      "research_done": true,
+      "topics": [
+        "products",
+        "competitors"
+      ],
+      "correct": true
+    },
+    {
+      "company": "Samsung Electronics",
+      "listed": true,
+      "tools": [
+        "get_company_profile",
+        "search_news",
+        "search",
+        "search",
+        "get_stock_price",
+        "get_financials"
+      ],
+      "stock_choice": true,
+      "research_done": true,
+      "topics": [
+        "products",
+        "competitors"
+      ],
+      "correct": true
+    },
+    {
+      "company": "Siemens",
+      "listed": true,
+      "tools": [
+        "get_company_profile",
+        "search_news",
+        "search",
+        "search",
+        "get_stock_price",
+        "get_financials",
+        "search",
+        "get_stock_price",
+        "get_financials"
+      ],
+      "stock_choice": true,
+      "research_done": true,
+      "topics": [
+        "products",
+        "competitors"
+      ],
+      "correct": true
+    },
+    {
+      "company": "Zoho",
+      "listed": false,
+      "tools": [
+        "get_company_profile",
+        "search_news",
+        "search",
+        "search"
+      ],
+      "stock_choice": true,
+      "research_done": true,
+      "topics": [
+        "products",
+        "competitors"
+      ],
+      "correct": true
+    },
+    {
+      "company": "Cargill",
+      "listed": false,
+      "tools": [
+        "get_company_profile",
+        "search_news",
+        "search",
+        "search"
+      ],
+      "stock_choice": true,
+      "research_done": true,
+      "topics": [
+        "products",
+        "competitors"
+      ],
+      "correct": true
+    },
+    {
+      "company": "IKEA",
+      "listed": false,
+      "tools": [
+        "get_company_profile",
+        "search_news",
+        "search",
+        "search"
+      ],
+      "stock_choice": true,
+      "research_done": true,
+      "topics": [
+        "products",
+        "competitors"
+      ],
+      "correct": true
+    },
+    {
+      "company": "LEGO",
+      "listed": false,
+      "tools": [
+        "get_company_profile",
+        "search_news",
+        "search",
+        "search"
+      ],
+      "stock_choice": true,
+      "research_done": true,
+      "topics": [
+        "products",
+        "competitors"
+      ],
+      "correct": true
+    },
+    {
+      "company": "Rolex",
+      "listed": false,
+      "tools": [
+        "get_company_profile",
+        "search_news",
+        "search",
+        "search"
+      ],
+      "stock_choice": true,
+      "research_done": true,
+      "topics": [
+        "products",
+        "competitors"
+      ],
+      "correct": true
+    },
+    {
+      "company": "Huawei",
+      "listed": false,
+      "tools": [
+        "get_company_profile",
+        "search_news",
+        "search",
+        "search"
+      ],
+      "stock_choice": true,
+      "research_done": true,
+      "topics": [
+        "products",
+        "competitors"
+      ],
+      "correct": true
+    },
+    {
+      "company": "Aldi",
+      "listed": false,
+      "tools": [
+        "get_company_profile",
+        "search_news",
+        "search",
+        "search"
+      ],
+      "stock_choice": true,
+      "research_done": true,
+      "topics": [
+        "products",
+        "competitors"
+      ],
+      "correct": true
+    },
+    {
+      "company": "Patagonia",
+      "listed": false,
+      "tools": [
+        "get_company_profile",
+        "search_news",
+        "search",
+        "search"
+      ],
+      "stock_choice": true,
+      "research_done": true,
+      "topics": [
+        "products",
+        "competitors"
+      ],
+      "correct": true
+    },
+    {
+      "company": "Deloitte",
+      "listed": false,
+      "tools": [
+        "get_company_profile",
+        "search_news",
+        "search",
+        "search"
+      ],
+      "stock_choice": true,
+      "research_done": true,
+      "topics": [
+        "products",
+        "competitors"
+      ],
+      "correct": true
+    },
+    {
+      "company": "Bloomberg LP",
+      "listed": false,
+      "tools": [
+        "get_company_profile",
+        "search_news",
+        "search",
+        "search"
+      ],
+      "stock_choice": true,
+      "research_done": true,
+      "topics": [
+        "products",
+        "competitors"
+      ],
+      "correct": true
+    }
+  ]
+}
